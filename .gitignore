@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+data/
+models/
+embeddings/
+*.pdf
+*.zip
+git rm -r --cached venv
+
+git rm -r --cached data
+git rm -r --cached *.pdf
+
